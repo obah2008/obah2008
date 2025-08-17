@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Emmanuel Obah (EOLO)
 
-🚀 Aspiring **Cybersecurity Engineer** | Infosec Enthusiast | ISO/IEC 27001 Certified  
+🚀 Aspiring **Cybersecurity Engineer** | Infosec Enthusiast | ISO/IEC 27001 Certified | ISC2 CC certified
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emmanuel-obah-8a0521333/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/obah2008)
