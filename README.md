@@ -36,7 +36,7 @@
 ## 🌍 About Me
 - 🎓 Studying Computer Science at University of Ibadan  
 - 🛡️ Preparing for **Security+**  
-- 🌐 Passionate about SOC operations, cloud security, and ethical hacking  
+- 🌐 Passionate about Security operations, cloud security, and security infrastructure 
 - 📬 Reach me: [eobah105@gmail.com](mailto:eobah105@gmail.com)
 
 ---
