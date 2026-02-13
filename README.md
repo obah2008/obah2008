@@ -1,4 +1,4 @@
-# 👋 Hi I'm EOLO
+# 👋 Hello there I'm EOLO
 
 🚀 Aspiring **Cybersecurity Engineer** | Infosec Enthusiast | ISO/IEC 27001 Certified | ISC2 CC certified
 
